@@ -1,0 +1,77 @@
+body{
+
+  background:#222;
+
+  color:white;
+
+  text-align:center;
+
+  font-family:Arial;
+}
+
+.game-container{
+
+  position:relative;
+
+  width:700px;
+
+  margin:auto;
+}
+
+.board{
+
+  width:700px;
+}
+
+/* PION */
+
+.player{
+
+  width:22px;
+  height:22px;
+
+  border-radius:50%;
+
+  position:absolute;
+
+  border:2px solid white;
+}
+
+/* WARNA */
+
+.merah{
+  background:red;
+}
+
+.biru{
+  background:blue;
+}
+
+.kuning{
+  background:yellow;
+}
+
+.hijau{
+  background:green;
+}
+
+/* BUTTON */
+
+button{
+
+  margin-top:20px;
+
+  padding:12px 25px;
+
+  font-size:20px;
+
+  border:none;
+
+  border-radius:10px;
+
+  cursor:pointer;
+}
+
+h2{
+  margin-top:15px;
+}
